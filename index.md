@@ -5,7 +5,7 @@
 # [3分動画](https://lite.tiktok.com/t/ZSgXU3aoL/)  
 [60動画](https://lite.tiktok.com/t/ZSM3Brfdn/) 
 
-# [①はちみつ](https://lite.tiktok.com/t/ZS95XmyDKtcyf-zGxAl/)　　[②はちみつ](https://lite.tiktok.com/t/ZS9Us8p7GxxPv-74miN/)
+# [①はちみつ](https://lite.tiktok.com/t/ZS95XmyDKtcyf-zGxAl/)　　[②はちみつ](https://lite.tiktok.com/t/ZS95oDRG3NWgj-gubTj/)
 
 
 # [メイン](https://lite.tiktok.com/t/ZS95XmXMLhfkH-gXlFV/)　　　[サブ](https://lite.tiktok.com/t/ZS95CUmbk6uCj-wF7dW/)
